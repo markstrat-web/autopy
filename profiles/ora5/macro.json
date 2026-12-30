@@ -19,10 +19,14 @@
         { "type": "zero", "note": "Move to zero before starting" },
         { "type": "go", "target": "car_settings" },
         { "type": "wait", "seconds": 2, "note": "Let the settings screen load" },
-        { "type": "go", "target": "monitoring_tab" },
+        { "type": "go", "target": "perception_tab" },
         { "type": "go", "target": "dms_ok" },
         { "type": "go", "target": "dms_toggle" },
-        { "type": "go", "target": "dms_confirm" },
+        { "type": "go", "target": "perception_confirm" },
+        { "type": "go", "target": "occupant_toggle" },
+        { "type": "go", "target": "perception_confirm" },
+        { "type": "go", "target": "vital_toggle" },
+        { "type": "go", "target": "perception_confirm" },
         { "type": "go", "target": "exit_home" },
         { "type": "go", "target": "android_auto" }
       ]
